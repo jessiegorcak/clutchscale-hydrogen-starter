@@ -1,0 +1,52 @@
+{
+  "name": "clutchscale-hydrogen-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "hydrogen skills check --mode=warn && vite dev",
+    "dev:https": "hydrogen skills check --mode=warn && vite dev",
+    "build": "react-router build",
+    "preview": "react-router build && vite preview",
+    "lint": "eslint .",
+    "typecheck": "react-router typegen && tsc && hydrogen gql check --fail-on-warn",
+    "deploy": "shopify hydrogen deploy --assets-dir dist/client --worker-dir dist/server",
+    "link": "shopify hydrogen link",
+    "env:pull": "shopify hydrogen env pull"
+  },
+  "dependencies": {
+    "@remix-run/cookie": "^0.6.0",
+    "@remix-run/session": "^0.4.2",
+    "@shopify/hydrogen": "2026.10.5",
+    "isbot": "^5.1.36",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
+    "react-router": "8.5.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@react-router/dev": "8.5.1",
+    "@react-router/fs-routes": "8.5.1",
+    "@shopify/cli": "4.8.1",
+    "@shopify/mini-oxygen": "latest",
+    "@shopify/oxygen-workers-types": "^4.1.6",
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^22",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "gql.tada": "^1.9.2",
+    "graphql": "^16.13.2",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.79.0",
+    "vite": "^8.0.3"
+  },
+  "engines": {
+    "node": "^22.22 || ^24"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "description": "ClutchScale Production Starter \u2014 Shopify Hydrogen storefront on Oxygen with mock.shop demo store, leads capture and admin"
+}
